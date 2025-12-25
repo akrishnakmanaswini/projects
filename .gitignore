@@ -1,0 +1,43 @@
+# System Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python & Environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data Files (Download these manually as per DATA_SETUP.md)
+*.csv
+*.xlsx
+*.zip
+*.tar.gz
+*.json
+
+# Specific Data Directories (Keep README/markdowns, ignore data)
+01-Sales-Analytics-Dashboard/data/*
+!01-Sales-Analytics-Dashboard/data/*.md
+02-Churn-Prediction-Model/data/*
+!02-Churn-Prediction-Model/data/*.md
+03-Timeseries-Forecasting/data/*
+!03-Timeseries-Forecasting/data/*.md
+04-Web-Analytics-Dashboard/data/*
+!04-Web-Analytics-Dashboard/data/*.md
+
+# Power BI & Binary Files
+*.pbix
+*.pdf
+
+# Internal/Private Files
+secrets.py
+config_private.py
